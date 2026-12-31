@@ -1,0 +1,59 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/src/Game/NPC/TalkMessageInfo.cpp"
+#include "Game/NPC/TalkMessageInfo.hpp"
+#include "Game/LiveActor/Nerve.hpp"
+
+TalkMessageInfo::TalkMessageInfo() : _0(0), mCameraSetID(0), _6(0), mCameraType(2), mTalkType(0), _A(-1), _B(-1) {
+}
+
+bool TalkMessageInfo::isNormalTalk() const {
+    return mTalkType == 0;
+}
+
+bool TalkMessageInfo::isShortTalk() const {
+    return mTalkType == 1;
+}
+
+bool TalkMessageInfo::isEventTalk() const {
+    return mTalkType == 2 || mTalkType == 3;
+}
+
+bool TalkMessageInfo::isComposeTalk() const {
+    return false;
+}
+
+bool TalkMessageInfo::isFlowTalk() const {
+    return false;
+}
+
+bool TalkMessageInfo::isNullTalk() const {
+    return false;
+}
+
+bool TalkMessageInfo::isBalloonCall() const {
+    return mBalloonType == 2;
+}
+
+bool TalkMessageInfo::isBalloonFix() const {
+    return false;
+}
+
+bool TalkMessageInfo::isBalloonSign() const {
+    return mBalloonType == 3;
+}
+
+bool TalkMessageInfo::isBalloonInfo() const {
+    return false;
+}
+
+bool TalkMessageInfo::isBalloonIcon() const {
+    return mBalloonType == 4;
+}
+
+bool TalkMessageInfo::isCameraNormal() const {
+    return mCameraType == 0;
+}
+
+bool TalkMessageInfo::isCameraEvent() const {
+    return mCameraType == 1;
+}

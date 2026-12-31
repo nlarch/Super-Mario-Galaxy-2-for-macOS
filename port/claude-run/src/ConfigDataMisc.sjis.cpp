@@ -1,0 +1,77 @@
+#include "/Users/nico/Library/Application Support/galaxy2-lab/claude-sauve/sauve/SauvegardeG2.hpp"
+#include <cstdlib>
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/src/Game/System/ConfigDataMisc.cpp"
+#include "Game/System/ConfigDataMisc.hpp"
+#include <JSystem/JSupport/JSUMemoryInputStream.hpp>
+#include <JSystem/JSupport/JSUMemoryOutputStream.hpp>
+
+#define FLAG_LAST_LOADED_MARIO 0x1
+#define FLAG_COMPLETE_ENDING_MARIO 0x2
+#define FLAG_COMPLETE_ENDING_LUIGI 0x4
+
+ConfigDataMisc::ConfigDataMisc() : mFlag(FLAG_LAST_LOADED_MARIO), mLastModified() {
+    initializeData();
+}
+
+bool ConfigDataMisc::isLastLoadedMario() const {
+    return !((mFlag & FLAG_LAST_LOADED_MARIO) - 1);
+}
+
+void ConfigDataMisc::setLastLoadedMario(bool lastLoadedMario) {
+    if (lastLoadedMario) {
+        mFlag |= FLAG_LAST_LOADED_MARIO;
+    } else {
+        mFlag &= ~FLAG_LAST_LOADED_MARIO;
+    }
+}
+
+void ConfigDataMisc::onCompleteEndingMario() {
+    mFlag |= FLAG_COMPLETE_ENDING_MARIO;
+}
+
+void ConfigDataMisc::onCompleteEndingLuigi() {
+    mFlag |= FLAG_COMPLETE_ENDING_LUIGI;
+}
+
+bool ConfigDataMisc::isOnCompleteEndingMario() {
+    return (mFlag & FLAG_COMPLETE_ENDING_MARIO) != 0;
+}
+
+bool ConfigDataMisc::isOnCompleteEndingLuigi() {
+    return (mFlag & FLAG_COMPLETE_ENDING_LUIGI) != 0;
+}
+
+OSTime ConfigDataMisc::getLastModified() const {
+    return mLastModified;
+}
+
+void ConfigDataMisc::updateLastModified() {
+    mLastModified = OSGetTime();
+}
+
+u32 ConfigDataMisc::makeHeaderHashCode() const {
+    return 0x1;
+}
+
+u32 ConfigDataMisc::getSignature() const {
+    return 'MISC';
+}
+
+s32 ConfigDataMisc::serialize(u8* pBuffer, u32 size) const {
+    SauvegardeG2::ecrit64(pBuffer, u64(mLastModified));
+    return 8;
+}
+
+s32 ConfigDataMisc::deserialize(const u8* pBuffer, u32 size) {
+    initializeData();
+
+    mLastModified = OSTime(SauvegardeG2::lu64(pBuffer));
+
+    return 0;
+}
+
+void ConfigDataMisc::initializeData() {
+    mFlag = FLAG_LAST_LOADED_MARIO;
+    mLastModified = 0;
+}

@@ -1,0 +1,27 @@
+{
+  "max_workers": 4,
+  "max_model_calls": 4,
+  "max_run_calls": null,
+  "coordinator": "gpt-6.1-sol",
+  "reviewer": "gpt-6.1-sol",
+  "tiers": [
+    "gpt-6-luna",
+    "gpt-6.1-sol",
+    "gpt-6-astra"
+  ],
+  "max_attempts": null,
+  "max_task_calls": null,
+  "max_task_tokens": null,
+  "max_transient_retries": 3,
+  "transient_backoff_seconds": 2,
+  "max_blocked_attempts": 3,
+  "stagnation_attempts": 2,
+  "timeout_seconds": 180,
+  "max_output_tokens": 4000,
+  "reasoning_effort": {
+    "worker": "medium",
+    "escalated_worker": "high",
+    "coordinator": "medium",
+    "reviewer": "high"
+  }
+}

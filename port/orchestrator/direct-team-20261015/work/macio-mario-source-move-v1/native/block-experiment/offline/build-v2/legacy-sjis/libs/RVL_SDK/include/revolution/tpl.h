@@ -1,0 +1,54 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/libs/RVL_SDK/include/revolution/tpl.h"
+#ifndef TPL_H
+#define TPL_H
+
+#include "revolution/gx.h"
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+typedef struct {
+    u16 numEntries;
+    u8 unpacked;
+    u8 _4;
+    GXTlutFmt format;
+    char* data;
+} TPLClutHeader, *TPLClutHeaderPtr;
+
+typedef struct {
+    u16 height;
+    u16 width;
+    u32 format;
+    char* data;
+    GXTexWrapMode wrapS;
+    GXTexWrapMode wrapT;
+    GXTexFilter minFilter;
+    GXTexFilter magFilter;
+    f32 LODBias;
+    u8 edgeLODEnable;
+    u8 minLOD;
+    u8 maxLOD;
+    u8 unpacked;
+} TPLHeader, *TPLHeaderPtr;
+
+typedef struct {
+    TPLHeaderPtr textureHeader;
+    TPLClutHeaderPtr CLUTHeader;
+} TPLDescriptor, *TPLDescriptorPtr;
+
+typedef struct {
+    u32 versionNumber;
+    u32 numDescriptors;
+    TPLDescriptorPtr descriptorArray;
+} TPLPalette, *TPLPalettePtr;
+
+void TPLBind(TPLPalettePtr);
+TPLDescriptorPtr TPLGet(TPLPalettePtr, u32);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif // TPL_H

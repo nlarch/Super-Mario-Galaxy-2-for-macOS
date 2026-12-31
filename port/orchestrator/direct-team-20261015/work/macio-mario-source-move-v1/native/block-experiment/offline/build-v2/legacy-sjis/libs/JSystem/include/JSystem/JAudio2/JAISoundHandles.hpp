@@ -1,0 +1,42 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/libs/JSystem/include/JSystem/JAudio2/JAISoundHandles.hpp"
+#pragma once
+
+#include "JSystem/JAudio2/JAISound.hpp"
+#include "JSystem/JGeometry/TVec.hpp"
+#include <stdint.h>
+
+class JAISeqDataUser;
+
+class JAISoundHandles {
+public:
+    JAISoundHandles(JAISoundHandle* handles, int handleNum) {
+        mHandles = handles;
+        mNumHandles = handleNum;
+    };
+
+    JAISoundHandle& operator[](int n) {
+        return mHandles[n];
+    }
+
+    JAISoundHandle* getHandle(int n) {
+        return &mHandles[n];
+    }
+
+    JAISound* getSound(int n) {
+        return getHandle(n)->getSound();
+    }
+
+    int getNumHandles() const {
+        return mNumHandles;
+    }
+
+    JAISoundHandle* getHandleSoundID(JAISoundID);
+    JAISoundHandle* getFreeHandle();
+    JAISoundHandle* getHandleUserData(uintptr_t);
+
+    void setPos(const TVec3f&);
+
+    /* 0x00 */ JAISoundHandle* mHandles;
+    /* 0x04 */ int mNumHandles;
+};

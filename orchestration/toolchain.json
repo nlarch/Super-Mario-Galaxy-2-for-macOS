@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "ghidra": {
+    "install": "~/Library/Application Support/galaxy2-lab/tools/ghidra_12.1.4_PUBLIC",
+    "headless": "~/Library/Application Support/galaxy2-lab/tools/ghidra_12.1.4_PUBLIC/support/analyzeHeadless",
+    "java_home": "~/Library/Application Support/galaxy2-lab/tools/java/jdk-21.0.12.1+1/Contents/Home",
+    "project": "~/Library/Application Support/galaxy2-lab/ghidra-verification/projects",
+    "name": "galaxy2-headless",
+    "program": "main.dol",
+    "scope": "Separate saved project. Only the verification function has been defined; no whole-game analysis.",
+    "scripts": "/Users/nico/Library/Application Support/galaxy2-lab/tools/ghidra-scripts",
+    "script_sha256": {
+      "ExportFunction.java": "27d8d5d516a279916116b3c75edef5665c493af7aa037e56fda087c12aaf6024",
+      "DefineVerificationFunction.java": "ad4dddc021a076be148b97382d37d852c57937a64c6eb5b21a74261495ea5b14"
+    }
+  },
+  "rust": {
+    "rustc": "/Users/nico/Library/Application Support/galaxy2-lab/tools/rust/rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc",
+    "version": "1.99.0",
+    "host": "aarch64-apple-darwin",
+    "rustc_sha256": "dd6f58440b3418aa9157ae3f05d71eecff741ca41bc4eec120e7e8f2d933b9a0",
+    "profile": "minimal",
+    "install": "~/Library/Application Support/galaxy2-lab/tools/rust",
+    "installer_sha256": "ec1b9233e7f72990ecd8e62063fa7f6c3dfc2bec8e97f88bff165f9100ac696a",
+    "source": "https://rust-lang.org/tools/install/",
+    "scope": "Local project tools, no shell profile changes; validators require version and hash."
+  }
+}

@@ -1,0 +1,51 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/include/Game/System/GameSystemFunction.hpp"
+#pragma once
+
+namespace GameSystemFunction {
+    void loadAudioStaticWaveData();
+    bool isLoadedAudioStaticWaveData();
+    void initAfterStationedResourceLoaded();
+    void setSceneNameObjHolderToNameObjRegister();
+    bool isCreatedGameDataHolder();
+    bool isCreatedSystemWipe();
+    bool isDoneLoadSystemArchive();
+    bool tryToLoadSystemArchive();
+    void requestChangeArchivePlayer(bool);
+    bool isEndChangeArchivePlayer();
+    void activateScreenPreserver();
+    void deactivateScreenPreserver();
+    bool isOccurredSystemWarning();
+    bool isResetProcessing();
+    void setResetOperationApplicationReset();
+    void setResetOperationReturnToMenu();
+    void requestResetGameSystem(bool);
+    void requestGoWiiMenu(bool);
+    void forceToDeactivateHomeButtonLayout();
+    void resetCurrentScenarioNo();
+    bool isPermitToResetSaveDataHandleSequence();
+    void prepareResetSaveDataHandleSequence();
+    bool isPrepareResetSaveDataHandleSequence();
+    void restoreFromResetSaveDataHandleSequence();
+    bool isPermitToResetAudioSystem();
+    void prepareResetAudioSystem();
+    void requestResetAudioSystem(bool);
+    bool isDoneResetAudioSystem();
+    void resumeResetAudioSystem();
+    void stopControllerLeaveWatcher();
+    void startControllerLeaveWatcher();
+    void restartControllerLeaveWatcher();
+    void setPadConnectCallback();
+    void resetAllControllerRumble();
+    void setAutoSleepTimeWiiRemote(bool);
+    bool setPermissionToCheckWiiRemoteConnectAndScreenDimming(bool);
+    void onPauseBeginAllRumble();
+    void onPauseEndAllRumble();
+    void onHomeButtonMenuBeginAllRumble();
+    void onHomeButtonMenuCloseAllRumble();
+    void onHomeButtonMenuEndAllRumble();
+    void prepareResetSystem();
+    bool isPreparedFadeinSystem();
+    void restartSceneController();
+    bool isDisplayStrapRemineder();
+};  // namespace GameSystemFunction

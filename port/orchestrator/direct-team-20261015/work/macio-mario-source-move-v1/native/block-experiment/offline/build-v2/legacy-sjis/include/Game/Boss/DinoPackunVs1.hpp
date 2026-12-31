@@ -1,0 +1,40 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/include/Game/Boss/DinoPackunVs1.hpp"
+#pragma once
+
+#include "Game/Boss/DinoPackunBattleEgg.hpp"
+#include "Game/Boss/DinoPackunDemo.hpp"
+#include "Game/Boss/DinoPackunSequencer.hpp"
+
+class DinoPackunBattleVs1Lv1;
+class DinoPackunBattleVs1Lv2;
+
+class DinoPackunVs1 : public DinoPackunSequencer {
+public:
+    DinoPackunVs1(DinoPackun*);
+
+    virtual ~DinoPackunVs1();
+    virtual void start();
+    virtual void init();
+    virtual bool isUseEggShell() const;
+    virtual s32 getVsCount() const;
+
+    void exeWaitStart();
+    void exeOpeningDemo();
+    void exeBattleEgg();
+    void exeCryDemo();
+    void exeBattleLv1();
+    void exeAngryDemo();
+    void exeBattleLv2();
+    void exeBattleLv3();
+    void exeDownDemo();
+#ifdef PETARI_NATIVE
+    // For the smoke run's actor observation (Game/Util/NativeActorObserve.hpp, "DinoPiranha").
+    s32 nativeObservePhase() const;
+#endif
+
+    DinoPackunDemo* mDemo;               // 0x10
+    DinoPackunBattleEgg* mEgg;           // 0x14
+    DinoPackunBattleVs1Lv1* mBattleLv1;  // 0x18
+    DinoPackunBattleVs1Lv2* mBattleLv2;  // 0x1C
+};

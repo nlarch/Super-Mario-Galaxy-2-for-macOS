@@ -1,0 +1,20 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/include/Game/Ride.hpp"
+#pragma once
+
+#include "Game/Ride/BigBubble.hpp"
+#include "Game/Ride/Creeper.hpp"
+#include "Game/Ride/Fluff.hpp"
+#include "Game/Ride/FluffWind.hpp"
+#include "Game/Ride/JumpBranch.hpp"
+#include "Game/Ride/Plant.hpp"
+#include "Game/Ride/Pole.hpp"
+#include "Game/Ride/SlingShooter.hpp"
+#include "Game/Ride/SpaceCocoon.hpp"
+#include "Game/Ride/SphereController.hpp"
+#include "Game/Ride/SurfRay.hpp"
+#include "Game/Ride/SurfRayTutorial.hpp"
+#include "Game/Ride/SwingRope.hpp"
+#include "Game/Ride/Tamakoro.hpp"
+#include "Game/Ride/TamakoroTutorial.hpp"
+#include "Game/Ride/Trapeze.hpp"

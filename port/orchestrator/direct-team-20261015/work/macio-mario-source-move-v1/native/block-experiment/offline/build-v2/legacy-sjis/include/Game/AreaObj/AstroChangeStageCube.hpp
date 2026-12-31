@@ -1,0 +1,20 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/include/Game/AreaObj/AstroChangeStageCube.hpp"
+#pragma once
+
+#include "Game/AreaObj/AreaObj.hpp"
+
+class AstroChangeStageCube : public AreaObj {
+public:
+    AstroChangeStageCube(int, const char*);
+
+    virtual ~AstroChangeStageCube();
+
+    virtual void init(const JMapInfoIter&);
+    virtual void movement();
+    virtual bool isInVolume(const TVec3f&) const;
+
+    u32 _3C;
+    u32 _40;
+    s32 mWaitFrame;
+};

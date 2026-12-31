@@ -1,0 +1,79 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/libs/nw4r/include/nw4r/lyt/group.h"
+#pragma once
+
+#include "nw4r/ut/LinkList.h"
+#include "nw4r/lyt/pane.h"
+#include "nw4r/lyt/resources.h"
+#include <cstddef>
+
+namespace nw4r {
+    namespace lyt {
+        namespace detail {
+            struct PaneLink {
+                ut::LinkListNode mLink;
+                Pane* mTarget;
+            };
+        };
+
+        // The node offset must be the real member offset (the zero fallback is for
+// tooling builds only; natively it made list links overwrite the vtable pointer).
+#if defined(__MWERKS__) || defined(PETARI_NATIVE)
+        typedef ut::LinkList<detail::PaneLink, offsetof(detail::PaneLink, mLink)> PaneLinkList;
+        #else
+        typedef ut::LinkList<detail::PaneLink, 0>   PaneLinkList;
+        #endif
+
+        class Group {
+        public:
+            Group(const res::Group *, Pane *);
+
+            virtual ~Group();
+
+            void Init();
+
+            const char* GetName() const {
+                 return mName;
+            }
+
+            PaneLinkList& GetPaneList() { 
+                return mPaneLinkList;
+            }
+
+            inline void AppendPane(Pane *);
+
+            bool IsUserAllocated() const {
+                return mbUserAllocated;
+            }
+
+            ut::LinkListNode mLink;
+            PaneLinkList mPaneLinkList;
+            char mName[17];
+            u8 mbUserAllocated;
+            u8 mPadding[2];
+        };
+
+        // The node offset must be the real member offset (the zero fallback is for
+// tooling builds only; natively it made list links overwrite the vtable pointer).
+#if defined(__MWERKS__) || defined(PETARI_NATIVE)
+        typedef ut::LinkList<Group, offsetof(Group, mLink)> GroupList;
+        #else
+        typedef ut::LinkList<Group, 0> GroupList;
+        #endif
+
+        class GroupContainer {
+        public:
+            GroupContainer() {
+
+            }
+
+            ~GroupContainer();
+
+            void AppendGroup(Group *);
+
+            Group* FindGroupByName(const char *);
+
+            GroupList mGroupList;
+        };
+    };
+};

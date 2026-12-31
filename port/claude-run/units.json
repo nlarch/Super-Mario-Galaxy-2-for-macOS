@@ -1,0 +1,1385 @@
+[
+ {
+  "name": "SceneDataInitializer",
+  "object": "SceneDataInitializer.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/SceneDataInitializer.sjis.cpp"
+ },
+ {
+  "name": "ModelChangableObjFactory",
+  "object": "ModelChangableObjFactory.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ModelChangableObjFactory.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-plant-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "GameSequenceFunction",
+  "object": "GameSequenceFunction.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/GameSequenceFunction.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/startup-routing-v24",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AreaObj",
+  "object": "AreaObj.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/AreaObj.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/provider-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NameObjFactory",
+  "object": "NameObjFactory.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/NameObjFactory.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-star-piece-follow-group-v1/provider-cpu-v3/generated/src",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "PlacementInfoOrdered",
+  "object": "PlacementInfoOrdered.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/PlacementInfoOrdered.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/takobo-family-expansion-v1/positions-provider-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "LayoutCoreUtil",
+  "object": "LayoutCoreUtil.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/LayoutCoreUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/pointer-picture-v17",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TalkNodeCtrl",
+  "object": "TalkNodeCtrl.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/TalkNodeCtrl.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scene-message-flow-msbf-v1/v2",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeKuriboPickups",
+  "object": "NativeKuriboPickups.o",
+  "recipe": "compile-pickups.json",
+  "source": "src/NativeKuriboPickups.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/takobo-family-expansion-v1/positions-provider-v1/source-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "JASSeqParser",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/JASSeqParser.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/JSystem/JAudio2",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "ShadowVolumeFlatModel",
+  "object": "ShadowVolumeFlatModel.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ShadowVolumeFlatModel.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/LiveActor",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionCoinPool",
+  "object": "NativeCompositionCoinPool.o",
+  "recipe": "compile-coinpool.json",
+  "source": "src/NativeCompositionCoinPool.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-earthen-pipe-v1/follow-owner-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeMarioFixture",
+  "object": "NativeMarioFixture.o",
+  "recipe": "compile-fixture.json",
+  "source": "src/NativeMarioFixture.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/scenario-takobo-lifecycle-build-v1/inputs/root/src",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "PowerStar",
+  "object": "PowerStar.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/PowerStar.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "ScreenUtil",
+  "object": "ScreenUtil.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ScreenUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/hud-data-v29",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "GameStageClearSequence",
+  "object": "GameStageClearSequence.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/GameStageClearSequence.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "NativeCompositionKuribo",
+  "object": "NativeCompositionKuribo.o",
+  "recipe": "compile-kuribo.json",
+  "source": "src/NativeCompositionKuribo.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/native-generated-multi-host-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "Tico",
+  "object": "Tico.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/Tico.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run/tico",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionAvatarBoundary",
+  "object": "NativeCompositionAvatarBoundary.o",
+  "recipe": "compile-boundary.json",
+  "source": "src/NativeCompositionAvatarBoundary.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/yoshi-fruit-avatar-boundary-v1/direct-position-v5/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SuperSpinDriver",
+  "object": "SuperSpinDriver.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/SuperSpinDriver.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-spin-driver-v1/cpu-v2-owner/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TalkDirector",
+  "object": "TalkDirector.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/TalkDirector.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/talk-profile-v26",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeLmsHolder",
+  "object": "NativeLmsHolder.o",
+  "recipe": "compile-lms.json",
+  "source": "src/NativeLmsHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scene-message-flow-msbf-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "MessageUtil",
+  "object": "MessageUtil.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/MessageUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/pointer-picture-v17",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AuroraShader",
+  "object": "",
+  "recipe": "compile-aurora.json",
+  "source": "src/AuroraShader.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/native/gx/stages",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "SwitchArea",
+  "object": "SwitchArea.o",
+  "recipe": "compile-switch.json",
+  "source": "src/SwitchArea.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "LiftFlower",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/LiftFlower.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionSpinSwitchArea",
+  "object": "NativeCompositionSpinSwitchArea.o",
+  "recipe": "compile-spinarea.json",
+  "source": "src/NativeCompositionSpinSwitchArea.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-cloud-tunnel-v1/thread-handoff-v1/cpu-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "CinemaFrame",
+  "object": "CinemaFrame.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/CinemaFrame.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TalkTextFormer",
+  "object": "TalkTextFormer.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/TalkTextFormer.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/NPC",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "CustomTagProcessor",
+  "object": "CustomTagProcessor.o",
+  "recipe": "compile-ctp.json",
+  "source": "src/CustomTagProcessor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-super-spin-driver-v1/color-tag-v1/cpu-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "BenefitItemLifeUp",
+  "object": "BenefitItemLifeUp.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/BenefitItemLifeUp.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "BenefitItemInvincible",
+  "object": "BenefitItemInvincible.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/BenefitItemInvincible.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "CoinHolder",
+  "object": "CoinHolder.o",
+  "recipe": "compile-coinholder.json",
+  "source": "src/CoinHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/composition-placed-coin-v1/consumer-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "StarPiece",
+  "object": "StarPiece.o",
+  "recipe": "compile-starpiece.json",
+  "source": "src/StarPiece.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-takobo-v1/scene-pool-init-v1/generated",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "ScenarioTitle",
+  "object": "ScenarioTitle.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ScenarioTitle.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "ImageEffectResource",
+  "object": "ImageEffectResource.o",
+  "recipe": "compile-imageeffect.json",
+  "source": "src/ImageEffectResource.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-depth-of-field-area-v1/renderer-v2/root-delta-v3/generated/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "DinoPackunBaby",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/DinoPackunBaby.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "StarPieceCluster",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/StarPieceCluster.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionPlant",
+  "object": "NativeCompositionPlant.o",
+  "recipe": "compile-plant.json",
+  "source": "src/NativeCompositionPlant.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-cut-bush-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeTakoboComponents",
+  "object": "NativeTakoboComponents.o",
+  "recipe": "compile-takobo-components.json",
+  "source": "src/NativeTakoboComponents.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/takobo-family-expansion-v1/positions-provider-v1/source-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeTakoboBehavior",
+  "object": "NativeTakoboBehavior.o",
+  "recipe": "compile-takobo-behavior.json",
+  "source": "src/NativeTakoboBehavior.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/takobo-family-expansion-v1/positions-provider-v1/source-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "CrystalCageOpa",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/CrystalCageOpa.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "NativeTakoboInk",
+  "object": "NativeTakoboInk.o",
+  "recipe": "compile-takobo-ink.json",
+  "source": "src/NativeTakoboInk.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-takobo-v1/ink-cpu-v2/v3/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionKickStone",
+  "object": "NativeCompositionKickStone.o",
+  "recipe": "compile-kickstone.json",
+  "source": "src/NativeCompositionKickStone.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-kick-stone-v1/message-boundary-v2/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "StarPointerUtil",
+  "object": "StarPointerUtil.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/StarPointerUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/sequence-profile-v21",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "PowerStarEventKeeper",
+  "object": "PowerStarEventKeeper.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/PowerStarEventKeeper.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/fixture-postplacement-v31",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "WPadPointer",
+  "object": "WPadPointer.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/WPadPointer.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "WPadButton",
+  "object": "WPadButton.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/WPadButton.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeCompositionPipeRuntime",
+  "object": "NativeCompositionPipeRuntime.o",
+  "recipe": "compile-piperuntime.json",
+  "source": "src/NativeCompositionPipeRuntime.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-earthen-pipe-v1/runtime-null-boundary-v2/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "ScenarioStarter",
+  "object": "ScenarioStarter.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ScenarioStarter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "ActorMovementUtil",
+  "object": "ActorMovementUtil.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ActorMovementUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Util",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SmallStone",
+  "object": "SmallStone.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/SmallStone.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "GlobalGravityObj",
+  "object": "GlobalGravityObj.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/GlobalGravityObj.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Gravity",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AppelsMac",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/AppelsMac.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "RestartObj",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/RestartObj.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-fidelite/objets",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "Patakuri",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/Patakuri.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-fidelite/objets",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "Kuribo",
+  "object": "Kuribo.o",
+  "recipe": "compile-kuribo.json",
+  "source": "src/Kuribo.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/native-generated-multi-host-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativeSuperSpinDriverState",
+  "object": "NativeSuperSpinDriverState.o",
+  "recipe": "compile-spinstate.json",
+  "source": "src/NativeSuperSpinDriverState.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-super-spin-driver-v1/provider-member-v2/generated/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SceneExecutor",
+  "object": "SceneExecutor.o",
+  "recipe": "compile-sceneexec.json",
+  "source": "src/SceneExecutor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-cloud-tunnel-v1/provider-cpu-v5/generated/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SequenceUtil",
+  "object": "SequenceUtil.o",
+  "recipe": "compile-sequtil.json",
+  "source": "src/SequenceUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/fixture-restart-v34",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "WPadHVSwing",
+  "object": "WPadHVSwing.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/WPadHVSwing.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudBgmMgr",
+  "object": "AudBgmMgr.cpp.o",
+  "recipe": "compile-audbgmmgr.json",
+  "source": "src/AudBgmMgr.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SoundUtil",
+  "object": "SoundUtil.cpp.o",
+  "recipe": "compile-soundutil.json",
+  "source": "src/SoundUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Util",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudBgmSetting",
+  "object": "AudBgmSetting.cpp.o",
+  "recipe": "compile-audbgmsetting.json",
+  "source": "src/AudBgmSetting.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudBgm",
+  "object": "AudBgm.cpp.o",
+  "recipe": "compile-audbgm.json",
+  "source": "src/AudBgm.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudSystem",
+  "object": "AudSystem.cpp.o",
+  "recipe": "compile-audsystem.json",
+  "source": "src/AudSystem.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-audio/sons8/inc"
+ },
+ {
+  "name": "AudG2Action",
+  "object": "",
+  "recipe": "compile-audbgmsetting.json",
+  "source": "src/AudG2Action.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-audio",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "LiveActor",
+  "object": "LiveActor.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/LiveActor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/LiveActor",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "PortagesMac",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/PortagesMac.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages",
+  "add": true,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "BreakableCage",
+  "object": "BreakableCage.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/BreakableCage.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "DummyDisplayModel",
+  "object": "DummyDisplayModel.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DummyDisplayModel.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "GrandStarReturnDemoStarter",
+  "object": "GrandStarReturnDemoStarter.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/GrandStarReturnDemoStarter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "ObjUtil",
+  "object": "ObjUtil.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ObjUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Util",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "ScenarioSelectStar",
+  "object": "ScenarioSelectStar.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ScenarioSelectStar.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Map",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "StarReturnDemoStarter",
+  "object": "StarReturnDemoStarter.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/StarReturnDemoStarter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-matching/portages/include"
+ },
+ {
+  "name": "CoinAppearSpot",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/CoinAppearSpot.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "TicoCoin",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/TicoCoin.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WireCoverCage",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/WireCoverCage.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "CylinderRotateLift",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/CylinderRotateLift.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "Dreamer",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/Dreamer.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "SuperDreamer",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/SuperDreamer.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "GhostAttackGhost",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/GhostAttackGhost.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "ExterminationSwitch",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/ExterminationSwitch.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "LuigiIntrusively",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/LuigiIntrusively.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "PetitPorter",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/PetitPorter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "KuriboProfile",
+  "object": "KuriboProfile.o",
+  "recipe": "compile-kuribo.json",
+  "source": "src/KuriboProfile.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/native-generated-multi-host-v1/src",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-kuribo-interaction-v1/candidate-v1/generated"
+ },
+ {
+  "name": "CrystalCage",
+  "object": "CrystalCage.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/CrystalCage.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/MapObj",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "KuriboInteraction",
+  "object": "KuriboInteraction.o",
+  "recipe": "compile-kuribo.json",
+  "source": "src/KuriboInteraction.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/native-generated-multi-host-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TalkMessageCtrl",
+  "object": "TalkMessageCtrl.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/TalkMessageCtrl.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scene-message-flow-msbf-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TalkMessageInfo",
+  "object": "TalkMessageInfo.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/TalkMessageInfo.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/NPC",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudSceneMgr",
+  "object": "AudSceneMgr.cpp.o",
+  "recipe": "compile-audscenemgr.json",
+  "source": "src/AudSceneMgr.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "FileSelectSky",
+  "object": "FileSelectSky.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/FileSelectSky.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Map",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "BrosButton",
+  "object": "BrosButton.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/BrosButton.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "MessageHolder",
+  "object": "MessageHolder.o",
+  "recipe": "compile-lms.json",
+  "source": "src/MessageHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scene-message-flow-msbf-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TitleSequenceProduct",
+  "object": "TitleSequenceProduct.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/TitleSequenceProduct.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "FileSelectCameraController",
+  "object": "FileSelectCameraController.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/FileSelectCameraController.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Map",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "FileSelector",
+  "object": "FileSelector.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/FileSelector.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Map",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "Sky",
+  "object": "Sky.o",
+  "recipe": "compile-sky.json",
+  "source": "src/Sky.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/common-normal-sky-binding-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SaveDataHandleSequence",
+  "object": "SaveDataHandleSequence.o",
+  "recipe": "compile-savehandle.json",
+  "source": "src/SaveDataHandleSequence.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/counter-storage-v2/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "UserFile",
+  "object": "UserFile.o",
+  "recipe": "compile-userfile.json",
+  "source": "src/UserFile.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/counter-storage-v2/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "GameDataGalaxyStorage",
+  "object": "GameDataGalaxyStorage.o",
+  "recipe": "compile-galaxystorage.json",
+  "source": "src/GameDataGalaxyStorage.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/counter-storage-v4/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "StringUtil",
+  "object": "StringUtil.o",
+  "recipe": "compile-stringutil.json",
+  "source": "src/StringUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/message-lms-v14",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "StarPointerTarget",
+  "object": "StarPointerTarget.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/StarPointerTarget.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "ScenarioSelectLayout",
+  "object": "ScenarioSelectLayout.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/ScenarioSelectLayout.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/layout-integration-v35",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/layout-integration-v35/include"
+ },
+ {
+  "name": "SauvegardeG2",
+  "object": "SauvegardeG2.o",
+  "recipe": "compile-savehandle.json",
+  "source": "src/SauvegardeG2.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-sauve/sauve",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "GameDataHolder",
+  "object": "GameDataHolder.o",
+  "recipe": "compile-gamedataholder.json",
+  "source": "src/GameDataHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/counter-storage-v2/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "BinaryDataChunkHolder",
+  "object": "BinaryDataChunkHolder.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/BinaryDataChunkHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SaveDataFileAccessor",
+  "object": "SaveDataFileAccessor.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/SaveDataFileAccessor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SaveDataHandler",
+  "object": "SaveDataHandler.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/SaveDataHandler.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "ConfigDataMisc",
+  "object": "ConfigDataMisc.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/ConfigDataMisc.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SysConfigFile",
+  "object": "SysConfigFile.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/SysConfigFile.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "V1PlanetCore",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/V1PlanetCore.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run/vaisseau",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WorldMapAccessPanel",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/WorldMapAccessPanel.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-vaisseau",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WPadStick",
+  "object": "WPadStick.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/WPadStick.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "MarioFacePlanetPrevious",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/MarioFacePlanetPrevious.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WorldMapV1",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/WorldMapV1.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-carte",
+  "add": true,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/libs/JSystem/include"
+ },
+ {
+  "name": "StarPieceDirector",
+  "object": "StarPieceDirector.o",
+  "recipe": "compile-spd.json",
+  "source": "src/StarPieceDirector.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-kuribo-pickups-v1/candidate-v1/generated",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "Meister",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/Meister.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "MiniRouteLineV1",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/MiniRouteLineV1.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "ChangeRoom",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/ChangeRoom.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1/etape8",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "ItemRoomDoor",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/ItemRoomDoor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1/etape8/arrete",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WorldWarpPoint",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/WorldWarpPoint.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1/etape8/arrete",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "V1ShipEndStartPosCameraSetter",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/V1ShipEndStartPosCameraSetter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-run/vaisseau",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "CameraManGame",
+  "object": "CameraManGame.cpp.o",
+  "recipe": "compile-lms.json",
+  "source": "src/CameraManGame.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Camera",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "PnjVaisseau",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/PnjVaisseau.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "InformationMessage",
+  "object": "InformationMessage.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/InformationMessage.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/hud-data-v29",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "InformationObserver",
+  "object": "InformationObserver.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/InformationObserver.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "NativePictureReplace",
+  "object": "NativePictureReplace.o",
+  "recipe": "compile-lms.json",
+  "source": "src/NativePictureReplace.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-oneup-msbt-v1/v1",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/pointer-picture-v17/include"
+ },
+ {
+  "name": "StoryBookText",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/StoryBookText.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "AreaObjContainer",
+  "object": "AreaObjContainer.o",
+  "recipe": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo/compile-areacontainer.json",
+  "source": "src/AreaObjContainer.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-first-world-terrain-v1/original-stage-composition-v1/scenario-dreamer-dead-count-area-v1/provider-v1/src",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "TicoBaby",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/TicoBaby.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "OpeningDemoObj",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/OpeningDemoObj.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "StoryBookDemo",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/StoryBookDemo.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-village/cadre",
+  "add": true,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "DemoExecutor",
+  "object": "DemoExecutor.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoExecutor.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "DemoFunction",
+  "object": "DemoFunction.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoFunction.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "DemoActionKeeper",
+  "object": "DemoActionKeeper.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoActionKeeper.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "SceneChangeArea",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/SceneChangeArea.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "PlaneModeArea",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/PlaneModeArea.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "V1CameraArea",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/V1CameraArea.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "WorldMapSky",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/WorldMapSky.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-v1",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "V1Village",
+  "object": "",
+  "recipe": "compile-lms.json",
+  "source": "src/V1Village.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-village/livre",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "MeetKoopaDemoObj",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/MeetKoopaDemoObj.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/claude-transfo",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "DemoStartRequestUtil",
+  "object": "DemoStartRequestUtil.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoStartRequestUtil.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "DemoPlayerKeeper",
+  "object": "DemoPlayerKeeper.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoPlayerKeeper.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "DemoTalkAnimCtrl",
+  "object": "DemoTalkAnimCtrl.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/DemoTalkAnimCtrl.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Demo",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/demo-profile-v25/include"
+ },
+ {
+  "name": "FileSelectInfo",
+  "object": "FileSelectInfo.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/FileSelectInfo.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "MiiSelectIcon",
+  "object": "MiiSelectIcon.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/MiiSelectIcon.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "MiiConfirmIcon",
+  "object": "MiiConfirmIcon.cpp.o",
+  "recipe": "compile-liveactor.json",
+  "source": "src/MiiConfirmIcon.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Screen",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "AudCameraWatcher",
+  "object": "AudCameraWatcher.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/AudCameraWatcher.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/GameAudio",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "OverwriteJAudio",
+  "object": "OverwriteJAudio.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/OverwriteJAudio.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/AudioLib",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "WPadHolder",
+  "object": "WPadHolder.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/WPadHolder.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/System",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "SceneNameObjMovementController",
+  "object": "SceneNameObjMovementController.cpp.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/SceneNameObjMovementController.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/Game/Scene",
+  "add": false,
+  "extra_include": null
+ },
+ {
+  "name": "LytTextBox",
+  "object": "",
+  "recipe": "compile-sdi.json",
+  "source": "src/LytTextBox.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/build-v2/legacy-sjis/src/nw4r/lyt",
+  "add": true,
+  "extra_include": null
+ },
+ {
+  "name": "StarPieceCounter",
+  "object": "StarPieceCounter.o",
+  "recipe": "compile-sdi.json",
+  "source": "src/StarPieceCounter.sjis.cpp",
+  "include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/layout-integration-v35",
+  "add": false,
+  "extra_include": "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/layout-integration-v35/include"
+ }
+]

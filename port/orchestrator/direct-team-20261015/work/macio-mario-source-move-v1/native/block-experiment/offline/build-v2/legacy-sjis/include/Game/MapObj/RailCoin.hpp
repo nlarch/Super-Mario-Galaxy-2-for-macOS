@@ -1,0 +1,23 @@
+#include <petari/utf16.h>
+#line 1 "/Users/nico/Library/Application Support/galaxy2-lab/orchestrator/direct-team-20261015/work/macio-mario-source-move-v1/native/block-experiment/offline/MacioGalaxy/include/Game/MapObj/RailCoin.hpp"
+#pragma once
+
+#include "Game/MapObj/CoinGroup.hpp"
+
+class RailCoin : public CoinGroup {
+public:
+    RailCoin(const char*);
+
+    virtual ~RailCoin();
+    virtual void initCoinArray(const JMapInfoIter&);
+    virtual void placementCoin();
+    virtual const char* getCoinName() const;
+
+    void placementNormalRail();
+    void placementMercatorRail();
+};
+
+namespace MR {
+    NameObj* createRailCoin(const char*);
+    NameObj* createRailPurpleCoin(const char*);
+};  // namespace MR

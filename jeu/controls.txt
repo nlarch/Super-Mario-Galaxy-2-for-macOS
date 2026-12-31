@@ -1,0 +1,5 @@
+# Commandes de Nicolas : A au clic gauche, spin au clic molette, Star Bits au clic droit.
+A=Key:Space,Mouse:Left
+B=Mouse:Right
+Shake=Key:F,Mouse:Middle
+CameraOrbitHold=
