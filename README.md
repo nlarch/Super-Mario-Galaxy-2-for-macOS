@@ -1,40 +1,52 @@
-# Galaxy 2 Lab · Apple Silicon
+# Super Mario Galaxy 2 for macOS
 
-Port natif expérimental de Super Mario Galaxy 2 sur macOS ARM64. Du 14 octobre au 12 novembre 2026, le travail a porté sur une boucle jouable autour de la première galaxie, **IslandFleetGalaxy**. La version finale **c209** reste incomplète.
+An unofficial native port of **Super Mario Galaxy 2** for Apple Silicon Macs. The game runs as an ARM64 macOS application without a Wii emulator. This repository includes the C++ source for the port, the patches used to build it, and the tools used to compare it with the original Wii game.
 
-[Application Mac c209](https://github.com/nlarch/galaxy2-lab/releases/tag/c209) · [Sources C++](port/claude-run/src/) · [Journal technique](docs/comment-jai-fait.md) · [Historique](docs/historique.md)
+[Browse the C++ source](port/claude-run/src/) · [Download the Mac build](https://github.com/nlarch/galaxy2-lab/releases/tag/c209) · [Read the development notes (French)](docs/comment-jai-fait.md)
 
-## Lancer le jeu
+## What's playable
 
-Décompresser la release sur un Mac Apple Silicon. Copier le répertoire local `~/Galaxy2-final/jeu/disque` à côté de `Jouer.command` et de `Petari.app`. Vérifier la présence de `disque/files` et `disque/sys`, puis ouvrir `Jouer.command`. Le lanceur crée une sauvegarde séparée. Espace ou clic gauche pour A, clic droit pour B, F ou clic molette pour le tourbillon.
+Build **c209** includes the title screen, file selection, the prologue, and the first mission of **Sky Station Galaxy** (`IslandFleetGalaxy`). You can fight Peewee Piranha and collect the Power Star. Only the first galaxy is playable. The world map, some transitions, and several cutscenes still differ from the Wii version.
 
-Le ZIP contient le port, les caches de pipelines graphiques fournis avec l’application et les commandes. Les données du disque et les sauvegardes personnelles restent locales. Seule la première galaxie est ouverte. Des écarts persistent sur la carte, les transitions et certaines cinématiques. Voir les [comparaisons avec Dolphin](docs/methode/ecarts-dolphin.md).
+## Run on macOS
 
-## Du binaire Wii au port Mac
+You'll need an Apple Silicon Mac and the extracted files from your own copy of the Wii game. The release includes the native application, graphics pipeline caches, a launcher, and a control configuration. Game data and save files are excluded.
 
-Le moteur s'appuie sur Petari et MacioGalaxy, issus du travail communautaire sur Galaxy 1. Les différences propres à Galaxy 2 ont été étudiées dans le DOL PowerPC avec [Ghidra](ghidra/). Trois contrôles répondent à des questions distinctes.
+1. Download and unzip [Galaxy2-c209-arm64.zip](https://github.com/nlarch/galaxy2-lab/releases/download/c209/Galaxy2-c209-arm64.zip).
+2. Place the extracted game data in a folder named `disque` next to `Petari.app` and `Jouer.command`. Check that both `disque/files/` and `disque/sys/` exist.
+3. Double-click `Jouer.command`. The launcher creates a separate `sauvegarde/` folder for saves and settings.
 
-| Question | Méthode | Résultat historique |
-| --- | --- | --- |
-| La reconstruction reproduit-elle les instructions Wii ? | [Recompilation PowerPC et comparaison au DOL](docs/outils/compare_ppc.py) | 1 071 fonctions exactes sur 1 250 testées au 2 novembre. Ce taux ne mesure pas la couverture du jeu. |
-| Le port se comporte-t-il comme l’original ? | [Captures synchronisées avec Dolphin](docs/methode/ecarts-dolphin.md) | Comparaison par événement du prologue, du niveau, du boss, du vaisseau et de la carte. |
-| Une modification casse-t-elle le parcours ? | [Scénarios automatisés](port/claude-run/parcours-v1.sh) | c209 validée en 5 379 secondes le 12 novembre. |
+| Action | Keyboard or mouse |
+| --- | --- |
+| A | Space or left click |
+| B | Right click |
+| Spin | F or middle click |
 
-## Lire le code
+## Explore the source
 
-- [Assemblage des correctifs](port/claude-run/patches.py) et [compilation incrémentale](port/claude-run/build.py). Les dossiers `port/claude-*` regroupent les contributions par chantier.
-- [Lanceur](port/claude-run/src/SuperSpinDriver.sjis.cpp), [Luma](port/claude-run/src/Tico.sjis.cpp) et [boss](port/claude-run/src/DinoPackunBaby.sjis.cpp). Les fichiers `.sjis.cpp` conservent leur encodage d’origine.
-- [Orchestrateur initial](orchestrator/), [tableau de bord](cockpit/) et [passage à un intégrateur unique](docs/orchestration.md). Les outils historiques supposent l’environnement de travail de 2026.
+The port builds on **Petari** and **MacioGalaxy**, two community projects for the first Super Mario Galaxy. I used [Ghidra](ghidra/) to study the original Wii executable and identify where Galaxy 2 diverged from that shared engine.
 
-## Périmètre de l’archive
+- **Gameplay** — Start with the [Launch Star](port/claude-run/src/SuperSpinDriver.sjis.cpp), [Luma](port/claude-run/src/Tico.sjis.cpp), or [Peewee Piranha](port/claude-run/src/DinoPackunBaby.sjis.cpp). Files ending in `.sjis.cpp` retain their original encoding.
+- **Build process** — [patches.py](port/claude-run/patches.py) assembles changes from the `port/claude-*` directories. [build.py](port/claude-run/build.py) recompiles modified units and links the app.
+- **Development tools** — The [orchestrator](orchestrator/) and [dashboard](cockpit/) coordinated the early work. The [orchestration notes](docs/orchestration.md) explain why a single integrator took over builds and releases.
 
-Instantané privé, sans historique Git antérieur. La sélection des dépendances suit le manifeste de c208, avec les fichiers de travail finaux, les correctifs c209 et 157 fichiers C++ du dossier de compilation. Deux modèles absents de l’atelier final, Patakuri et RestartObj, proviennent de l’archive c208. Les composants tiers conservent leurs droits respectifs.
+### Build status
 
-**Le clone seul ne permet pas de recompiler le port.** Les recettes utilisent des chemins absolus, des objets et des bibliothèques liés à l’atelier local. Conserver l’archive de recompilation c208 et le dossier de travail c209. La [preuve de recompilation](docs/methode/archive-finale.md) concerne c208.
+**A clean clone cannot yet rebuild c209.** The build scripts reference absolute paths, object files, and libraries from the original development machine. Use the prebuilt release to play.
 
-Pour tester les outils Python depuis la racine, indépendamment du jeu :
+This snapshot includes 157 C++ files from the final build directory and the c209 patches. The dependency list and two source templates, Patakuri and RestartObj, come from the c208 archive. The [isolated rebuild check](docs/methode/archive-finale.md) applies to c208. Third-party components retain their respective rights.
+
+## Verification
+
+The [PowerPC comparison tool](docs/outils/compare_ppc.py) recompiles reconstructed functions for Wii and compares the output with the original executable. Of 1,250 functions tested, 1,071 matched byte for byte. That sample measures accuracy only for the functions tested.
+
+[Recordings from Dolphin](docs/methode/ecarts-dolphin.md) provided a behavioral reference. Aligning the recordings at the same gameplay event made it possible to compare the prologue, boss fight, ship, and world map across both versions. The final build passed the [automated gameplay checks](port/claude-run/parcours-v1.sh) on November 12, 2026.
+
+Run the Python tests for the development tools independently of the game with these commands from the repository root.
 
 ```sh
 python3 -m unittest discover -s tests/orchestrator
 python3 -m unittest discover -s tests/cockpit
 ```
+
+[Development history (French)](docs/historique.md) · [Technical notes (French)](docs/comment-jai-fait.md)
